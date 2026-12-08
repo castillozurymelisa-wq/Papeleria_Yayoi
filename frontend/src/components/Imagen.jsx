@@ -1,7 +1,10 @@
 function Imagen() {
     return (
-        <div>
-            <img src={"../assets/logo.png"} alt="Logo de la Papelería Yayoi" />
+        <div className="imagen">
+            <img
+                src="/assets/logo.png/imagen1.jpeg"
+                alt="Logo de la Papelería Yayoi"
+            />
         </div>
     );
 }
