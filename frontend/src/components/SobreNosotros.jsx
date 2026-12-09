@@ -1,7 +1,7 @@
 function SobreNosotros() {
     return (
-        <main className="sobre-nosotros">
-            <a name="sobre-nosotros"><h1>Sobre Nosotros</h1></a>
+        <main className="sobre-nosotros" id="nosotros">
+            <h1>Sobre Nosotros</h1>
             <p>
                 Somos Papelería Yayoi, un negocio dedicado a ofrecer productos escolares, artículos de oficina y materiales de arte. Nuestro 
                 propósito es ayudar a estudiantes, maestros y personas en general a encontrar todo lo que necesitan en un solo 

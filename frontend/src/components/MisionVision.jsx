@@ -1,10 +1,9 @@
 function MisionVision() {
   return (
-    <section className="MisionVision">
-      <h2>Misión y Visión</h2>
+    <section className="MisionVision" id="mision-vision">
+      <h1>Misión y Visión</h1>
 
       <div className="card">
-        <h3>Misión</h3>
         <p>
           Brindar a nuestros clientes una amplia variedad
           de artículos de papelería, materiales escolares
@@ -19,7 +18,6 @@ function MisionVision() {
       </div>
 
       <div className="card">
-        <h3>Visión</h3>
         <p>
           Ser una papelería reconocida y preferida por
           los clientes gracias a nuestra variedad de
