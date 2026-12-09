@@ -3,6 +3,7 @@ import Imagen from "./components/Imagen";
 import Navbar from "./components/Navbar";
 import Inicio from "./components/Inicio";
 import SobreNosotros from "./components/SobreNosotros";
+import MisionVision from "./components/MisionVision";
 
 function App() {
  return (
@@ -12,6 +13,7 @@ function App() {
       <Navbar />
       <Inicio />
       <SobreNosotros />
+      <MisionVision/>
     </div>
   );
 }
