@@ -8,6 +8,7 @@ import Productos from "./components/Productos";
 import ImagenesProductos from "./components/ImagenesProductos";
 import Clientes from "./components/Clientes";
 import Galeria from "./components/Galeria";
+import Testimonios from "./components/Testimonios";
 
 function App() {
  return (
@@ -24,6 +25,7 @@ function App() {
       </section>
       <Clientes />
       <Galeria />
+      <Testimonios />
     </div>
   );
 }
