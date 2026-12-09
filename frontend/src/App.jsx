@@ -7,6 +7,7 @@ import MisionVision from "./components/MisionVision";
 import Productos from "./components/Productos";
 import ImagenesProductos from "./components/ImagenesProductos";
 import Clientes from "./components/Clientes";
+import Galeria from "./components/Galeria";
 
 function App() {
  return (
@@ -22,6 +23,7 @@ function App() {
         <ImagenesProductos />
       </section>
       <Clientes />
+      <Galeria />
     </div>
   );
 }

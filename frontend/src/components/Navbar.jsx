@@ -5,6 +5,7 @@ function Navbar() {
     { href: "#mision-vision", label: "Misión" },
     { href: "#productos", label: "Productos" },
     { href: "#clientes", label: "Clientes" },
+    { href: "#galeria", label: "Galería" },
   ];
 
   return (
