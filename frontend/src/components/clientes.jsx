@@ -1,9 +1,9 @@
-function ClientesAliados() {
+function Clientes() {
   return (
-    <section className="clientes">
+    <section className="clientes" id="clientes">
       <h2>Clientes y Aliados</h2>
       <p>
-        En papelería Nayeli nos interesa brindar
+        En papelería yayoi nos interesa brindar
         productos y atención de calidad a todas
         las personas que nos visitan.
       </p>
@@ -43,4 +43,4 @@ function ClientesAliados() {
   );
 }
 
-export default ClientesAliados;
+export default Clientes;

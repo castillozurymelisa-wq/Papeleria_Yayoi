@@ -6,7 +6,7 @@ import SobreNosotros from "./components/SobreNosotros";
 import MisionVision from "./components/MisionVision";
 import Productos from "./components/Productos";
 import ImagenesProductos from "./components/ImagenesProductos";
-import ClientesAliados from "./components/ClientesAliados";
+import Clientes from "./components/Clientes";
 
 function App() {
  return (
@@ -20,8 +20,8 @@ function App() {
       <section id="productos">
         <Productos />
         <ImagenesProductos />
-        <ClientesAliados />
       </section>
+      <Clientes />
     </div>
   );
 }
