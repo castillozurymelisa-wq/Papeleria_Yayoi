@@ -11,6 +11,7 @@ import Galeria from "./components/Galeria";
 import Testimonios from "./components/Testimonios";
 import Formulario from "./components/Formulario";
 import RedesSociales from "./components/RedesSociales";
+import AvisoPrivacidad from "./components/AvisoPrivacidad";
 
 function App() {
  return (
@@ -30,6 +31,7 @@ function App() {
       <Testimonios />
       <Formulario />
       <RedesSociales />
+      <AvisoPrivacidad />
     </div>
   );
 }
