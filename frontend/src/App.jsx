@@ -10,6 +10,7 @@ import Clientes from "./components/Clientes";
 import Galeria from "./components/Galeria";
 import Testimonios from "./components/Testimonios";
 import Formulario from "./components/Formulario";
+import RedesSociales from "./components/RedesSociales";
 
 function App() {
  return (
@@ -28,6 +29,7 @@ function App() {
       <Galeria />
       <Testimonios />
       <Formulario />
+      <RedesSociales />
     </div>
   );
 }
