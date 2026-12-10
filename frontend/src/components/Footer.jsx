@@ -1,6 +1,6 @@
 function Footer() {
   return (
-    <footer className="footer">
+    <footer className="footer" id="footer">
       <h2>PAPELERÍA YAYOI</h2>
 
       <div className="card">

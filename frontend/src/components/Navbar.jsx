@@ -10,6 +10,7 @@ function Navbar() {
     { href: "#formulario", label: "Formulario" },
     { href: "#redes", label: "Redes sociales" },
     { href: "#privacidad", label: "Privacidad" },
+
   ];
 
   return (

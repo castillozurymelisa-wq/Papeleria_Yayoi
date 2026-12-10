@@ -346,3 +346,355 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+:root {
+  --text: #463454;
+  --text-h: #56257f;
+  --bg: #fff7fc;
+  --border: #dfc5ef;
+  --code-bg: #ffe5f1;
+  --accent: #7440ad;
+  --accent-bg: #eed8fa;
+  --accent-border: #c291e0;
+  --social-bg: #ffd9e9;
+  --shadow: 0 12px 30px rgba(77, 36, 112, 0.16);
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at top left, #eedbff 0, transparent 38%),
+    linear-gradient(180deg, #eaf3ff 0%, #fff7fc 45%, #ffedf5 100%);
+  color: var(--text);
+}
+
+#root {
+  width: min(1126px, 100%);
+  border: 0;
+  background: rgba(255, 255, 255, 0.76);
+  box-shadow: var(--shadow);
+}
+
+.header {
+  min-height: 120px;
+  padding: 28px 24px;
+  border: 0;
+  background: linear-gradient(115deg, #c8e1ff 0%, #d9b8f0 52%, #ffbfdc 100%);
+}
+
+.header h1 {
+  color: #542578;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+}
+
+.imagen {
+  padding: 18px 16px;
+  background: linear-gradient(90deg, #efe1ff, #ffe4ef);
+}
+
+.imagen img {
+  border: 5px solid white;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 6px 18px rgba(99, 60, 134, 0.16);
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 12px 16px;
+  border: 0;
+  background: #61358f;
+  box-shadow: 0 4px 14px rgba(56, 35, 83, 0.16);
+}
+
+.navbar a {
+  color: white;
+  font-weight: 600;
+  border-radius: 999px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.navbar a:hover,
+.navbar a:focus-visible {
+  color: #542578;
+  background: #ffc9e0;
+  transform: translateY(-1px);
+}
+
+.inicio,
+.sobre-nosotros,
+.MisionVision,
+#productos,
+.clientes,
+.galeria,
+.testimonios,
+.formulario,
+.redes,
+.privacidad {
+  padding: 48px clamp(20px, 5vw, 56px);
+  border: 0;
+  scroll-margin-top: 72px;
+}
+
+.inicio {
+  margin: 28px auto;
+  width: calc(100% - 48px);
+  border: 1px solid #d5b6eb;
+  border-radius: 28px;
+  background: linear-gradient(135deg, #d4e8ff 0%, #ead2fa 54%, #ffd7e8 100%);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.inicio h1,
+.sobre-nosotros h1,
+.MisionVision h1,
+#productos h1,
+.clientes h1,
+.galeria h1,
+.testimonios h1,
+.formulario h1,
+.redes h1,
+.privacidad h1 {
+  margin: 0 0 22px;
+  color: #63318f;
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.inicio h2 {
+  margin-bottom: 12px;
+  color: #a43e7f;
+}
+
+.inicio p,
+.sobre-nosotros p,
+#productos p,
+.clientes > p,
+.card p {
+  color: #554a61;
+}
+
+.sobre-nosotros,
+.clientes,
+.testimonios,
+.privacidad {
+  background: rgba(235, 222, 248, 0.72);
+}
+
+.MisionVision {
+  background: linear-gradient(120deg, #e9dcfa, #ffdeec);
+}
+
+.MisionVision h1 {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+.card {
+  border: 1px solid #dfc5ef;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #ffffff, #fff0f7);
+  box-shadow: 0 6px 18px rgba(77, 36, 112, 0.12);
+}
+
+.card h3,
+.redes h3 {
+  color: #693996;
+}
+
+.clientes,
+.testimonios,
+.privacidad {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.clientes h1,
+.clientes > p,
+.testimonios h1,
+.testimonios > .card:first-of-type,
+.privacidad h1 {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+#productos ul {
+  color: #554a61;
+}
+
+.imagenes-productos {
+  padding: 8px 24px 48px;
+}
+
+.imagenes-productos img,
+.imagenes img {
+  border: 1px solid #dfc5ef;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 8px 22px rgba(77, 36, 112, 0.16);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.imagenes-productos img {
+  object-fit: contain;
+}
+
+.imagenes-productos img:hover,
+.imagenes img:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(77, 36, 112, 0.22);
+}
+
+.galeria {
+  background: linear-gradient(145deg, #dcecff, #ffe3ef);
+}
+
+.galeria-video {
+  box-shadow: 0 8px 22px rgba(89, 54, 123, 0.16);
+}
+
+.formulario {
+  background: linear-gradient(135deg, #e8ddfa, #ffdfed);
+}
+
+.formulario form {
+  max-width: 620px;
+  padding: 28px;
+  border: 1px solid #dfc5ef;
+  border-radius: 20px;
+  background: white;
+  box-shadow: var(--shadow);
+  text-align: left;
+}
+
+.formulario label {
+  color: #554a61;
+}
+
+.formulario input:not([type='radio']):not([type='checkbox']),
+.formulario textarea {
+  width: 100%;
+  margin-top: 6px;
+  border: 1px solid #c9a9e3;
+  border-radius: 10px;
+  background: #fffafd;
+  font: inherit;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+  outline: 3px solid #dcc2f1;
+  border-color: #7440ad;
+}
+
+button {
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: linear-gradient(110deg, #63358f, #a43e7f);
+  font: inherit;
+  font-weight: 650;
+  box-shadow: 0 5px 12px rgba(77, 36, 112, 0.24);
+}
+
+button:hover {
+  background: linear-gradient(110deg, #512878, #8c326b);
+  transform: translateY(-1px);
+}
+
+.redes {
+  text-align: center;
+}
+
+.redes .card {
+  margin: 16px auto;
+  max-width: 850px;
+}
+
+.redes iframe {
+  max-width: 850px;
+  margin-top: 20px;
+  border: 5px solid white;
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+}
+
+.footer {
+  padding: 32px 24px;
+  border: 0;
+  background: linear-gradient(115deg, #4f2b79, #704092);
+  color: white;
+}
+
+.footer h2 {
+  color: white;
+}
+
+.footer .card {
+  display: inline-block;
+  margin: 8px;
+  padding: 12px 18px;
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.25);
+  color: white;
+}
+
+.footer .card p {
+  color: white;
+}
+
+@media (max-width: 640px) {
+  .navbar {
+    position: static;
+  }
+
+  .inicio {
+    width: calc(100% - 28px);
+    margin: 18px auto;
+    padding: 36px 20px;
+    border-radius: 22px;
+  }
+
+  .inicio,
+  .sobre-nosotros,
+  .MisionVision,
+  #productos,
+  .clientes,
+  .galeria,
+  .testimonios,
+  .formulario,
+  .redes,
+  .privacidad {
+    padding: 36px 20px;
+  }
+
+  .clientes,
+  .testimonios,
+  .privacidad {
+    grid-template-columns: 1fr;
+  }
+
+  .clientes h1,
+  .clientes > p,
+  .testimonios h1,
+  .testimonios > .card:first-of-type,
+  .privacidad h1 {
+    grid-column: auto;
+  }
+
+  .imagenes-productos {
+    padding: 8px 16px 36px;
+  }
+
+  .formulario form {
+    padding: 20px;
+  }
+}
