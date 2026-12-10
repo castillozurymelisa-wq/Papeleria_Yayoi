@@ -12,6 +12,8 @@ import Testimonios from "./components/Testimonios";
 import Formulario from "./components/Formulario";
 import RedesSociales from "./components/RedesSociales";
 import AvisoDePrivacidad from "./components/AvisoDePrivacidad";
+import footer from "./components/Footer";
+import Footer from "./components/Footer";
 
 function App() {
  return (
@@ -32,6 +34,7 @@ function App() {
       <Formulario />
       <RedesSociales />
       <AvisoDePrivacidad />
+      <Footer />
     </div>
   );
 }
