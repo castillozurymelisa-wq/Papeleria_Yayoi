@@ -1,7 +1,7 @@
 function AvisoPrivacidad() {
   return (
-    <section className="privacidad">
-      <h2>Aviso de privacidad y términos legales</h2>
+    <section className="privacidad" id="privacidad">
+      <h1>Aviso de privacidad y términos legales</h1>
 
       <div className="card">
         <p>

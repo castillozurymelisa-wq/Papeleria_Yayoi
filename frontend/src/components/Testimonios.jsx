@@ -1,7 +1,7 @@
 function Testimonios() {
   return (
-    <section className="testimonios">
-      <h2>Testimonios</h2>
+    <section className="testimonios" id="testimonios">
+      <h1>Testimonios</h1>
 
       <div className="card">
         <p>

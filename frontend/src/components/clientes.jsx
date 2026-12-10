@@ -1,7 +1,7 @@
 function Clientes() {
   return (
     <section className="clientes" id="clientes">
-      <h2>Clientes y Aliados</h2>
+      <h1>Clientes y Aliados</h1>
       <p>
         En papelería yayoi nos interesa brindar
         productos y atención de calidad a todas

@@ -1,7 +1,7 @@
 function Formulario() {
   return (
-    <section className="formulario">
-      <h2>Formulario</h2>
+    <section className="formulario" id="formulario">
+      <h1>Formulario</h1>
 
       <form>
         <label>

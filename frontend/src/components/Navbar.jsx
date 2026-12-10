@@ -6,6 +6,10 @@ function Navbar() {
     { href: "#productos", label: "Productos" },
     { href: "#clientes", label: "Clientes" },
     { href: "#galeria", label: "Galería" },
+    { href: "#testimonios", label: "Testimonios" },
+    { href: "#formulario", label: "Formulario" },
+    { href: "#redes", label: "Redes sociales" },
+    { href: "#privacidad", label: "Privacidad" },
   ];
 
   return (

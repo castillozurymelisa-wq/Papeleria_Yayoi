@@ -1,7 +1,7 @@
 function RedesSociales() {
   return (
-    <section className="redes">
-      <h2>Redes sociales y Contacto</h2>
+    <section className="redes" id="redes">
+      <h1>Redes sociales y Contacto</h1>
 
       <div className="card">
         <p>
